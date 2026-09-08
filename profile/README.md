@@ -1,96 +1,67 @@
-# Sustainable Digital Assets (SDA)
+```yaml
+token: SDA Token (SDA)
+issuer: Sustainable Digital Assets Inc.
+network: Solana mainnet
+token_program: Solana SPL Token-2022
+mint: SDAmxfpgaGmtxTqcTcvr4yi2kBwEFxTLF2XU4oLFw4b
+decimals: 6
+maximum_supply: 100,000,000 SDA
+mint_authority: revoked
+freeze_authority: revoked
+dti: ZHSMZL7F9 (ISO 24165)
+lei: 89450058XEES8WCSCQ03
+mica_classification: MiCA Title II crypto-asset other than an ART or EMT (utility token)
+competent_authority: FIN-FSA
+white_paper_version: v1.3, published 2026-07-16
+white_paper_status: notified under MiCA Article 8, published in ESMA's register of notified crypto-asset white papers, 29 EEA states
+authorisations_held: none (no CASP, ART or EMT authorisation)
+website: https://sdafintech.com
+white_paper: https://sdafintech.com/documentation/whitepaper
+litepaper: https://sdafintech.com/documentation/litepaper
+explorer: https://solscan.io/token/SDAmxfpgaGmtxTqcTcvr4yi2kBwEFxTLF2XU4oLFw4b
+coin_gecko: https://www.coingecko.com/en/coins/sda-token
+supply_api_circulating: https://sdafintech.com/api/supply/circulating
+supply_api_total: https://sdafintech.com/api/supply/total
+x: https://x.com/sdatoken
+telegram: https://t.me/SDA_Token
+linkedin: https://www.linkedin.com/company/sustainable-digital-assets-inc
+```
 
-[![License](https://img.shields.io/badge/License-Proprietary-blue.svg)](LICENSE)
-[![Blockchain](https://img.shields.io/badge/Blockchain-Solana-purple.svg)](https://solana.com)
-[![Token Standard](https://img.shields.io/badge/Standard-SPL-green.svg)](https://spl.solana.com)
-[![Security](https://img.shields.io/badge/Security-Audited-brightgreen.svg)](docs/audits)
-[![Phase](https://img.shields.io/badge/Phase-Pre--Sale-orange.svg)](https://sdafintech.com)
+# Sustainable Digital Assets
 
-## 🌱 Transforming Renewable Energy Investment Through Blockchain
+Sustainable Digital Assets Inc. is the issuer of SDA Token (SDA). SDA is a utility token and a MiCA Title II crypto-asset other than an asset-referenced token (ART) or electronic money token (EMT). It is not a security token.
 
-**Sustainable Digital Assets (SDA)** is a regulatory-compliant security token that bridges digital capital markets with real-world renewable energy infrastructure. By tokenizing sustainable energy assets on the Solana blockchain, we're creating a transparent, accessible, and profitable pathway for global investors to participate in the clean energy revolution.
+SDA is supervised under MiCA. The competent authority is the Finnish Financial Supervisory Authority (FIN-FSA). Its digital token identifier is `ZHSMZL7F9` (ISO 24165). SDA holds no CASP, ART or EMT authorisation.
 
-### 🎯 Mission
+## Renewable energy and BESS platform
 
-Accelerate the global transition to sustainable energy by providing transparent, secure, and accessible investment opportunities that generate both financial returns and positive environmental impact.
+SDA connects on-chain participation with renewable-energy infrastructure, including battery energy storage systems (BESS) and grid-scale clean-energy projects.
 
-## 🚀 Key Features
+Current utility comprises:
 
-- **🏗️ Real Asset Backing**: Every token represents a stake in actual renewable energy infrastructure
-- **📊 Profit Sharing**: Token holders receive dividends from energy sales (Phase 3)
-- **🗳️ On-Chain Governance**: Democratic voting on project selection and capital allocation
-- **🔄 Equity Conversion**: Optional conversion to company equity at predetermined milestones
-- **✅ Regulatory Compliance**: MiFID II alignment and comprehensive legal framework
-- **⚡ Solana Powered**: High-speed, low-cost transactions with sub-second finality
+- Platform access.
+- Project data and analytics.
+- Non-financial governance participation.
+- Priority feature access.
 
-## 📈 Three-Phase Development Model
+The platform's ESG oracle publishes verifiable CO2-avoided data on-chain.
 
-### Phase 1: Token Launch & Market Building
-- Public token offering (40M tokens)
-- DEX listing and liquidity provision
-- Community building and governance setup
-- Target: Build to $100M market cap
+## Future roadmap, subject to applicable regulatory framework
 
-### Phase 2: Infrastructure Development
-- Convert 20M reserve tokens to finance up to $100M in renewable assets
-- First equity conversion window opens
-- CEX listing application
-- Construction of solar, wind, and storage facilities
+Dividends and equity conversion are future-roadmap concepts only. They are not current SDA Token utility or functionality. Any future implementation is subject to the applicable regulatory framework.
 
-### Phase 3: Revenue Generation & Expansion
-- Operating assets generate energy sales revenue
-- Annual dividend distributions begin
-- Second equity conversion opportunity
-- Portfolio expansion to 500+ GWh annual generation
+## Verify SDA Token
 
-### Core Technologies
-- **Blockchain**: Solana (2,000+ TPS, <$0.001 fees)
-- **Token Standard**: SPL Token
-- **Smart Contracts**: Anchor Framework (Rust)
-- **Oracle Integration**: Chainlink for price feeds
-- **AI Optimization**: Energy trading and grid management
-- **Security**: Multi-sig governance, hardware wallet integration
+- Compare the canonical mint with [Solscan](https://solscan.io/token/SDAmxfpgaGmtxTqcTcvr4yi2kBwEFxTLF2XU4oLFw4b).
+- Check [circulating supply](https://sdafintech.com/api/supply/circulating) and [total supply](https://sdafintech.com/api/supply/total).
+- Read the [white paper](https://sdafintech.com/documentation/whitepaper) and [litepaper](https://sdafintech.com/documentation/litepaper).
+- Check the [CoinGecko token page](https://www.coingecko.com/en/coins/sda-token).
+- Check the listed SDAUSDT markets on [Coinstore](https://www.coinstore.com/spot/SDAUSDT) and [BTCC](https://www.btcc.com/en-US/spot/SDAUSDT).
+- Read the [SDA Token Technical Reference](https://github.com/SustainableDigitalAssets/sda-token-technical-reference).
+- Use [sdafintech.com](https://sdafintech.com) as the canonical website.
 
-## 📚 Documentation
+## Official channels
 
-- [Whitepaper](https://sdafintech.com/whitepaper) - Comprehensive project documentation
-- [Litepaper](https://sdafintech.com/litepaper) - Executive summary
-- [Technical Docs](docs/technical/) - Smart contract specifications
-- [API Reference](docs/api/) - Integration guidelines
-- [Governance Guide](docs/governance/) - Voting and proposal procedures
-
-## 📊 Project Status
-
-| Milestone | Status | Target Date |
-|-----------|--------|-------------|
-| Pre-Sale Launch | ✅ Upcoming | Q3 2025 |
-| DEX Listing | ⏳ Planned | Q4 2025 |
-| Phase 2 Infrastructure | ⏳ Planned | Q2 2026 |
-
-## ⚖️ Legal & Compliance
-
-This project operates under a progressive compliance framework:
-- **Phase 1**: Participatory token under Nevis jurisdiction
-- **Phase 2**: EU MiFID II compliant security token
-- **Full compliance documentation**: [Legal Framework](docs/legal/)
-
-**Important**: This token may be considered a security in certain jurisdictions. Please consult legal counsel and review our [Risk Disclosures](docs/legal/risk-disclosures.md).
-
-## 🌐 Community & Resources
-
-- **Website**: [sdafintech.com](https://sdafintech.com)
-- **Twitter**: [@SDAFintech](https://twitter.com/sdafintech)
-- **Telegram**: [t.me/sdafintech](https://t.me/sdafintech)
-- **Discord**: [discord.gg/sdafintech](https://discord.gg/sdafintech)
-- **Email**: support@sdafintech.com
-
-## 📄 License
-
-This project is proprietary software. See [LICENSE](LICENSE) for details.
-
----
-
-<p align="center">
-  <strong>Building a Sustainable Future, One Token at a Time</strong><br>
-  Join us in revolutionizing renewable energy investment through blockchain technology
-</p>
+- X: [@sdatoken](https://x.com/sdatoken)
+- Telegram: [SDA_Token](https://t.me/SDA_Token)
+- LinkedIn: [Sustainable Digital Assets Inc.](https://www.linkedin.com/company/sustainable-digital-assets-inc)
