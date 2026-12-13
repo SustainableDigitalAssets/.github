@@ -1,32 +1,5 @@
 ![Sustainable Digital Assets](https://raw.githubusercontent.com/SustainableDigitalAssets/.github/main/profile/profile-banner.png)
 
-```yaml
-token: SDA Token (SDA)
-issuer: Sustainable Digital Assets Inc.
-network: Solana mainnet
-token_program: Solana SPL Token-2022
-mint: SDAmxfpgaGmtxTqcTcvr4yi2kBwEFxTLF2XU4oLFw4b
-decimals: 6
-maximum_supply: 100,000,000 SDA
-mint_authority: revoked
-freeze_authority: revoked
-dti: ZHSMZL7F9 (ISO 24165)
-lei: 89450058XEES8WCSCQ03
-mica_classification: MiCA Title II crypto-asset other than an ART or EMT
-competent_authority: FIN-FSA
-white_paper_version: v1.3, published 2026-07-16
-white_paper_status: published in ESMA's register of notified crypto-asset white papers, 29 EEA states
-website: https://sdafintech.com
-white_paper: https://sdafintech.com/documentation/whitepaper
-litepaper: https://sdafintech.com/documentation/litepaper
-explorer: https://solscan.io/token/SDAmxfpgaGmtxTqcTcvr4yi2kBwEFxTLF2XU4oLFw4b
-supply_api_circulating: https://sdafintech.com/api/supply/circulating
-supply_api_total: https://sdafintech.com/api/supply/total
-x: https://x.com/sdatoken
-telegram: https://t.me/SDA_Token
-linkedin: https://www.linkedin.com/company/sustainable-digital-assets-inc
-```
-
 # Sustainable Digital Assets
 
 **SDA Token is tokenizing renewable energy: holders vote on the solar and battery-storage projects it funds.**
@@ -54,9 +27,38 @@ Worked example: the [20 MW Atlántico solar farm](https://sdafintech.com/project
 
 SDA holders can convert SDA into SDA-RWA, the Phase-2 asset-backed security token that pays out project income (Phase 2, subject to regulatory approval; terms per the white paper).
 
+## Token facts
+
+```yaml
+token: SDA Token (SDA)
+issuer: Sustainable Digital Assets Inc.
+network: Solana mainnet
+token_program: Solana SPL Token-2022
+mint: SDAmxfpgaGmtxTqcTcvr4yi2kBwEFxTLF2XU4oLFw4b
+decimals: 6
+maximum_supply: 100,000,000 SDA
+mint_authority: revoked
+freeze_authority: revoked
+dti: ZHSMZL7F9 (ISO 24165)
+lei: 89450058XEES8WCSCQ03
+mica_classification: MiCA Title II crypto-asset other than an ART or EMT
+competent_authority: FIN-FSA
+white_paper_version: v1.3, published 2026-07-16
+white_paper_status: published in ESMA's register of notified crypto-asset white papers, 29 EEA states
+website: https://sdafintech.com
+white_paper: https://sdafintech.com/documentation/whitepaper
+litepaper: https://sdafintech.com/documentation/litepaper
+explorer: https://solscan.io/token/SDAmxfpgaGmtxTqcTcvr4yi2kBwEFxTLF2XU4oLFw4b
+supply_api_circulating: https://sdafintech.com/api/supply/circulating
+supply_api_total: https://sdafintech.com/api/supply/total
+x: https://x.com/sdatoken
+telegram: https://t.me/SDA_Token
+linkedin: https://www.linkedin.com/company/sustainable-digital-assets-inc
+```
+
 ## Verify it yourself
 
-The token facts in the data block above are checkable on-chain in three steps:
+The token facts above are checkable on-chain in three steps:
 
 1. Match the mint `SDAmxfpgaGmtxTqcTcvr4yi2kBwEFxTLF2XU4oLFw4b` on [Solscan](https://solscan.io/token/SDAmxfpgaGmtxTqcTcvr4yi2kBwEFxTLF2XU4oLFw4b).
 2. Check that mint and freeze authority are both revoked.
